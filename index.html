@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasty Bites — Simple Food Website (HTML-only)</title>
+  <meta name="description" content="A simple, HTML-only food website with navigation, menu, about, gallery, and contact sections." />
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header>
+    <h1>🍽️ Tasty Bites</h1>
+    <p>Fresh • Simple • Homemade</p>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <hr />
+  </header>
+
+  <!-- Main Content -->
+  <main id="home">
+    <section aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">Welcome</h2>
+      <p>
+        Welcome to <strong>Tasty Bites</strong> — your cozy corner for simple, delicious meals.
+        This demo website is built using <em>only HTML tags</em>, no CSS or JavaScript.
+      </p>
+      <p>
+        Explore our <a href="#menu">menu</a>, browse the <a href="#gallery">gallery</a>,
+        learn more <a href="#about">about us</a>, or <a href="#contact">get in touch</a>.
+      </p>
+    </section>
+
+    <hr />
+
+    <!-- Menu Section -->
+    <section id="menu" aria-labelledby="menu-heading">
+      <h2 id="menu-heading">Menu</h2>
+
+      <article>
+        <h3>Breakfast</h3>
+        <ul>
+          <li>Masala Omelette — ₹120</li>
+          <li>Poha — ₹80</li>
+          <li>Idli &amp; Sambar — ₹90</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Lunch</h3>
+        <ul>
+          <li>Veg Thali — ₹180</li>
+          <li>Paneer Butter Masala with Naan — ₹220</li>
+          <li>Chicken Biryani — ₹250</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Snacks &amp; Beverages</h3>
+        <ul>
+          <li>Veg Puff — ₹40</li>
+          <li>Samosa (2 pcs) — ₹50</li>
+          <li>Masala Chai — ₹30</li>
+          <li>Cold Coffee — ₹110</li>
+        </ul>
+      </article>
+
+      <h3>Allergens &amp; Dietary Info</h3>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>Common allergens present in dishes</caption>
+        <thead>
+          <tr>
+            <th>Dish</th>
+            <th>Contains</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Masala Omelette</td>
+            <td>Egg</td>
+          </tr>
+          <tr>
+            <td>Paneer Butter Masala</td>
+            <td>Dairy, Nuts (may contain)</td>
+          </tr>
+          <tr>
+            <td>Veg Puff</td>
+            <td>Gluten</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- Gallery Section -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery</h2>
+      <p>Some of our favorite bites!</p>
+
+      <figure>
+        <img src="https://via.placeholder.com/640x360?text=Breakfast+Platter" alt="Breakfast platter with toast, eggs, and fruits" width="640" height="360" />
+        <figcaption>Hearty Breakfast Platter</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://via.placeholder.com/640x360?text=Veg+Thali" alt="Traditional Indian veg thali with multiple bowls" width="640" height="360" />
+        <figcaption>Classic Veg Thali</figcaption>
+      </figure>
+
+      <figure>
+        <img src="https://via.placeholder.com/640x360?text=Paneer+Butter+Masala" alt="Paneer butter masala with naan" width="640" height="360" />
+        <figcaption>Paneer Butter Masala with Naan</figcaption>
+      </figure>
+    </section>
+
+    <hr />
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Us</h2>
+      <p>
+        We are a small family-run kitchen focused on simple, everyday food.
+        Our ingredients are sourced locally and meals are prepared fresh daily.
+      </p>
+      <details>
+        <summary>Our Story</summary>
+        <p>
+          Tasty Bites started in 2018 with a tiny stove and a big dream — to serve
+          homestyle meals at honest prices. Today, we still keep it simple and delicious.
+        </p>
+      </details>
+      <details>
+        <summary>Opening Hours</summary>
+        <ul>
+          <li>Mon–Fri: 8:00 AM – 9:00 PM</li>
+          <li>Sat–Sun: 9:00 AM – 10:00 PM</li>
+        </ul>
+      </details>
+    </section>
+
+    <hr />
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>We'd love to hear from you! Send us a message or place a pre-order.</p>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Details</legend>
+          <p>
+            <label for="name">Name:</label><br />
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </p>
+          <p>
+            <label for="email">Email:</label><br />
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </p>
+          <p>
+            <label for="phone">Phone:</label><br />
+            <input type="tel" id="phone" name="phone" placeholder="+91-XXXXXXXXXX" />
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order / Message</legend>
+          <p>
+            <label for="dish">Preferred Dish:</label><br />
+            <input list="dishes" id="dish" name="dish" placeholder="Start typing..." />
+            <datalist id="dishes">
+              <option value="Masala Omelette"></option>
+              <option value="Poha"></option>
+              <option value="Idli &amp; Sambar"></option>
+              <option value="Paneer Butter Masala"></option>
+              <option value="Chicken Biryani"></option>
+            </datalist>
+          </p>
+          <p>
+            <label for="qty">Quantity:</label><br />
+            <input type="number" id="qty" name="qty" min="1" max="20" value="1" />
+          </p>
+          <p>
+            <label for="message">Message:</label><br />
+            <textarea id="message" name="message" rows="5" cols="30" placeholder="Any special instructions?"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Send</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+
+      <address>
+        <p><strong>Address:</strong> 123 Food Street, Bengaluru, India</p>
+        <p><strong>Phone:</strong> +91-98765-43210</p>
+        <p><strong>Email:</strong> hello@tastybites.example</p>
+      </address>
+    </section>
+  </main>
+
+  <hr />
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <time datetime="2025">2025</time> Tasty Bites. All rights reserved.</p>
+    <p>
+      <a href="#home">Back to top</a>
+    </p>
+  </footer>
+</body>
+</html>
